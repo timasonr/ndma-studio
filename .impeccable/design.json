@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T19:15:00+02:00",
+  "title": "Design System: NDMA Studio",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "oklch(100% 0 0)", "tonalRamp": ["#1a1a1a", "#333333", "#4d4d4d", "#808080", "#b3b3b3", "#e6e6e6", "#f7f8fa", "#ffffff"] },
+      "wash": { "role": "neutral", "displayName": "Wash", "canonical": "oklch(97.5% 0.004 264)", "tonalRamp": ["#12141c", "#242838", "#3a4158", "#5c647c", "#8b93a8", "#c5cad6", "#e7e9f0", "#f7f8fa"] },
+      "tint": { "role": "neutral", "displayName": "Tint", "canonical": "oklch(95.5% 0.02 274)", "tonalRamp": ["#0c1030", "#1a2260", "#2a3490", "#4a58c0", "#7a86e0", "#b4bcf5", "#dfe3ff", "#eef0ff"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "oklch(14% 0 0)", "tonalRamp": ["#0d0d0d", "#1f1f1f", "#333333", "#595959", "#8a8a8a", "#c4c4c4", "#e8e8e8", "#ffffff"] },
+      "muted": { "role": "neutral", "displayName": "Quiet", "canonical": "oklch(45% 0 0)", "tonalRamp": ["#1a1a1a", "#2e2e2e", "#454545", "#595959", "#8a8a8a", "#bdbdbd", "#e4e4e4", "#f7f7f7"] },
+      "line": { "role": "neutral", "displayName": "Hairline", "canonical": "oklch(89% 0.012 274)", "tonalRamp": ["#1c2030", "#343a52", "#51587a", "#737aa0", "#9aa1c0", "#c5cadb", "#d9dced", "#f3f4f8"] },
+      "blue": { "role": "primary", "displayName": "Electric stamp", "canonical": "oklch(48% 0.28 264)", "tonalRamp": ["#000433", "#000866", "#000ca8", "#0012e0", "#001aff", "#4d66ff", "#99adff", "#e6eaff"] },
+      "blue-deep": { "role": "primary", "displayName": "Poster blue", "canonical": "oklch(32% 0.2 264)", "tonalRamp": ["#02041a", "#050a3a", "#081060", "#0818a8", "#1a2ec4", "#4d62e0", "#9aabf0", "#e4e8fa"] },
+      "blue-press": { "role": "primary", "displayName": "Stamp press", "canonical": "oklch(40% 0.26 264)", "tonalRamp": ["#00022a", "#000655", "#000c88", "#0012b8", "#1a2ad4", "#5568ee", "#a3b0f6", "#e7ebff"] },
+      "live": { "role": "status", "displayName": "Live", "canonical": "oklch(52% 0.14 150)", "tonalRamp": ["#062616", "#0a3d22", "#0e5a32", "#0e8a43", "#2ea85f", "#6cc88e", "#b4e6c8", "#e7f7ee"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Poster headline only." },
+      "headline": { "displayName": "Headline", "purpose": "Questions, service name, confirmation, FAQ." },
+      "body": { "displayName": "Body", "purpose": "Promise, session copy, inputs." },
+      "label": { "displayName": "Label", "purpose": "Chips, field labels, trust line." }
+    },
+    "shadows": [
+      { "name": "sheet-lift", "value": "0 18px 40px rgba(0, 0, 0, 0.22)", "purpose": "The white sheet on the blue field. Never on controls." }
+    ],
+    "motion": [
+      { "name": "panel-rise", "value": "0.5s cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "The booking panel opens once after a body question." }
+    ],
+    "breakpoints": [
+      { "name": "sheet", "value": "480px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Full-width commit for the booking.",
+      "html": "<button class=\"ds-btn-primary\">Записаться на 17:30 • 5 500 RSD</button>",
+      "css": ".ds-btn-primary { width: 100%; min-height: 52px; border: 0; border-radius: 999px; background: #001aff; color: #fff; font-family: Manrope, sans-serif; font-weight: 700; font-size: 1rem; padding: 12px 16px; } .ds-btn-primary:hover { background: #0012b8; } .ds-btn-primary:focus-visible { outline: 2px solid #001aff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Choice",
+      "kind": "button",
+      "refersTo": "button-choice",
+      "description": "One body question, title plus subtitle.",
+      "html": "<button class=\"ds-choice\"><span class=\"ds-choice-title\">Забиты мышцы после тренировок</span><span class=\"ds-choice-sub\">Спортивный массаж и глубокая проработка</span></button>",
+      "css": ".ds-choice { display: grid; gap: 2px; width: 100%; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid #d9dced; background: #fff; font-family: Manrope, sans-serif; color: #0d0d0d; } .ds-choice-title { font-weight: 700; font-size: 0.98rem; } .ds-choice-sub { color: #595959; font-size: 0.82rem; } .ds-choice:hover { background: #f7f8fa; } .ds-choice:focus-visible { outline: 2px solid #001aff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Slot chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "A date or a free window.",
+      "html": "<button class=\"ds-chip\">17:30</button>",
+      "css": ".ds-chip { border: 1px solid #d9dced; background: #fff; color: #0d0d0d; border-radius: 999px; min-height: 44px; padding: 0 14px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 0.9rem; } .ds-chip[aria-pressed='true'] { background: #001aff; border-color: #001aff; color: #fff; } .ds-chip:focus-visible { outline: 2px solid #001aff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Name or messenger contact.",
+      "html": "<label class=\"ds-field\"><span>Ваше имя</span><input></label>",
+      "css": ".ds-field { display: grid; gap: 6px; font-family: Manrope, sans-serif; color: #0d0d0d; } .ds-field span { font-size: 0.82rem; font-weight: 700; } .ds-field input { min-height: 48px; padding: 0 12px; border-radius: 14px; border: 1px solid #d9dced; background: #fff; font: inherit; } .ds-field input:focus-visible { outline: 2px solid #001aff; outline-offset: 2px; border-color: #001aff; }"
+    },
+    {
+      "name": "City switch",
+      "kind": "nav",
+      "refersTo": "button-primary",
+      "description": "Belgrade or Tbilisi. The active city is the electric pill.",
+      "html": "<div class=\"ds-cities\"><button class=\"is-on\">Белград</button><button>Тбилиси</button></div>",
+      "css": ".ds-cities { display: flex; padding: 3px; background: #f7f8fa; border-radius: 999px; font-family: Manrope, sans-serif; } .ds-cities button { border: 0; background: transparent; border-radius: 999px; min-height: 32px; padding: 4px 8px; font-weight: 600; font-size: 0.78rem; color: #595959; } .ds-cities button.is-on { background: #001aff; color: #fff; } .ds-cities button:focus-visible { outline: 2px solid #001aff; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A white poster you can book from.",
+    "overview": "The page is a narrow white sheet, the same proportion as a phone, set on the studio's deep blue when there is room around it. The headline is marker lettering. Everything that takes a booking is a plain geometric grotesque. Blue is the stamp: the mark, the active city, the chosen slot, and the commit button. The rest of the sheet stays white and black so the stamp stays rare.\n\nDensity is mobile-first. The first screen holds the offer and the four body questions. The schedule appears only after a choice. Depth comes from a wash panel on white paper, not from stacked cards.",
+    "keyCharacteristics": [
+      "White sheet, deep-blue field only outside the sheet",
+      "Marker display, Manrope for every control",
+      "One electric blue for action and selection",
+      "Pills for the commit and the slots, 14px corners for choices and fields",
+      "The circled, struck A is the logo, not a status icon"
+    ],
+    "rules": [
+      { "name": "The Stamp Rule", "body": "Electric blue marks the thing the thumb should hit next. It does not paint large neutral regions inside the sheet.", "section": "colors" },
+      { "name": "The Marker Rule", "body": "Pangolin is for short poster lines. Names, prices, buttons, and form labels stay in Manrope.", "section": "typography" },
+      { "name": "The Flat Sheet Rule", "body": "Shadows do not appear on buttons, cards, or the booking panel.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep the phone as one column and give tablet and desktop a two-column page that stops at 1120px.",
+      "Do use Pangolin on the poster lines and Manrope on the booking.",
+      "Do change price, currency note, and studio address when the city changes.",
+      "Do label demo prices, slots, and master names as a prototype."
+    ],
+    "donts": [
+      "Don't put a kicker or badge above a heading.",
+      "Don't add a second accent color for buttons or errors.",
+      "Don't put a colored glow on the sheet.",
+      "Don't replace the circled A with a generic check or a cancel symbol."
+    ]
+  }
+}
